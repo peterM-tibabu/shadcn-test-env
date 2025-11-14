@@ -3,12 +3,10 @@
 import { useState } from "react"
 import { Button } from "@/components/ui/button"
 import { Badge } from "@/components/ui/badge"
-import { 
-  ChevronUp, 
-  GripHorizontal, 
-  Minus, 
+import {
+  ChevronUp,
+  GripHorizontal,
   X,
-  Menu,
   MoreHorizontal,
   MoveVertical,
   ChevronsUp
@@ -144,7 +142,7 @@ export default function DraggableBarTestPage() {
               <div className="p-6">
                 <h3 className="mb-2 text-xl font-semibold">Minimal Dots</h3>
                 <p className="text-gray-600">
-                  Three dots in a row - subtle and minimal design that doesn't take much space.
+                  Three dots in a row - subtle and minimal design that doesn&apos;t take much space.
                 </p>
                 <div className="mt-4 h-64 rounded-lg bg-gray-100" />
               </div>

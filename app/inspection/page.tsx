@@ -77,7 +77,7 @@ export function EmptyState() {
         No Scheduled Inspections found
       </h3>
       <p className="text-center text-base text-gray-600">
-        Click on "Schedule Inspection" to input new records
+        Click on &quot;Schedule Inspection&quot; to input new records
       </p>
     </div>
   );

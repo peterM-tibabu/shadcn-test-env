@@ -24,7 +24,8 @@ import {
   Search,
   User,
   LogOut,
-  HelpCircle
+  HelpCircle,
+  type LucideIcon
 } from "lucide-react"
 import { cn } from "@/lib/utils"
 
@@ -480,12 +481,12 @@ function StructuredDashboardHeader() {
 }
 
 // Reusable Nav Item Component
-function NavItem({ 
-  icon: Icon, 
-  label, 
-  variant = "default" 
-}: { 
-  icon: any
+function NavItem({
+  icon: Icon,
+  label,
+  variant = "default"
+}: {
+  icon: LucideIcon
   label: string
   variant?: "default" | "corporate" | "minimal" | "structured"
 }) {
@@ -506,14 +507,14 @@ function NavItem({
 }
 
 // Nav Item with Dropdown
-function NavItemWithDropdown({ 
-  icon: Icon, 
-  label, 
+function NavItemWithDropdown({
+  icon: Icon,
+  label,
   variant = "default",
   isOpen,
   onToggle
-}: { 
-  icon: any
+}: {
+  icon: LucideIcon
   label: string
   variant?: "default" | "corporate" | "minimal" | "structured"
   isOpen: boolean
@@ -629,12 +630,12 @@ function MobileDrawer({
 }
 
 // Drawer Menu Item
-function DrawerMenuItem({ 
-  icon: Icon, 
-  label, 
-  onClick 
-}: { 
-  icon: any
+function DrawerMenuItem({
+  icon: Icon,
+  label,
+  onClick
+}: {
+  icon: LucideIcon
   label: string
   onClick: () => void
 }) {
@@ -656,7 +657,7 @@ function DrawerMenuItemWithSubmenu({
   isExpanded,
   onToggle
 }: {
-  icon: any
+  icon: LucideIcon
   label: string
   isExpanded: boolean
   onToggle: () => void

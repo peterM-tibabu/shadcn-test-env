@@ -23,14 +23,6 @@ const CurrencyInput = React.forwardRef<HTMLInputElement, CurrencyInputProps>(
       return num.toLocaleString("en-US");
     };
 
-    // Parse formatted string back to number
-    const parseNumber = (str: string): number | undefined => {
-      // Remove currency prefix and commas
-      const cleaned = str.replace(new RegExp(`^${currency}\\s*`), "").replace(/,/g, "");
-      const parsed = parseInt(cleaned, 10);
-      return isNaN(parsed) ? undefined : parsed;
-    };
-
     // Update display when value prop changes
     React.useEffect(() => {
       if (value !== undefined && value !== null) {
